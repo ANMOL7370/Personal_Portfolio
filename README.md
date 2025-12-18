@@ -24,7 +24,7 @@ Each project includes:
 
 ## 📬 Contact
 
-- **Email:** anmolkumarsingh17@gmail.com
+- **Email:** anmolkumarsingh171@gmail.com
 - **GitHub:** https://github.com/yourusername
 - **LinkedIn:** https://linkedin.com/in/yourprofile
 
